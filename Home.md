@@ -4,4 +4,6 @@
 
 <p>To run these tests you will need to download Appium Studio. There is one in T:\Gurpreet Singh\Utilities, and you can just install it from there, these test cases were written using the version given in the Transfer Drive.</p>
 
-<p>If you have any issues please contact Gurpreet Singh.</p>
+<p>You might also need to install the Eclipse IDE because these tests are just JUnit tests, but this can change anytime, because I am planning on creating a GUI for these tests to make it easier for everyone to run them. If this paragraph is still here, that would mean you need Eclipse IDE to run these tests. </p>
+
+<p>If you have any issues please contact QA.</p>
